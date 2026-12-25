@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T12:13:00Z",
+  "fetched_at": "2026-12-25T11:59:21Z",
   "item": {
     "publishedfileid": "3776340098",
     "result": 1,
@@ -19,11 +19,11 @@
     "visibility": 0,
     "banned": 0,
     "ban_reason": "",
-    "subscriptions": 1482,
+    "subscriptions": 1480,
     "favorited": 125,
-    "lifetime_subscriptions": 1933,
+    "lifetime_subscriptions": 1935,
     "lifetime_favorited": 134,
-    "views": 6181,
+    "views": 6182,
     "tags": [
       {
         "tag": "Script Mod"
