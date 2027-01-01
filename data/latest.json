@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T12:55:33Z",
+  "fetched_at": "2027-01-01T13:28:37Z",
   "item": {
     "publishedfileid": "3776340098",
     "result": 1,
@@ -19,11 +19,11 @@
     "visibility": 0,
     "banned": 0,
     "ban_reason": "",
-    "subscriptions": 1480,
+    "subscriptions": 1487,
     "favorited": 125,
-    "lifetime_subscriptions": 1940,
+    "lifetime_subscriptions": 1946,
     "lifetime_favorited": 134,
-    "views": 6197,
+    "views": 6201,
     "tags": [
       {
         "tag": "Script Mod"
@@ -31,8 +31,8 @@
     ]
   },
   "vote_data": {
-    "score": 0.6394557952880859,
-    "votes_up": 44,
+    "score": 0.6418918967247009,
+    "votes_up": 45,
     "votes_down": 3
   }
 }
